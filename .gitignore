@@ -1,0 +1,49 @@
+# Unity Cache
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# Build Files
+/[Bb]uild/
+/[Bb]uilds/
+*.apk
+*.aab
+*.app
+
+# Memory Captures & Recordings
+/[Mm]emory[Cc]aptures/
+/[Rr]ecordings/
+
+# IDE Cache
+.vs/
+.idea/
+.vscode/
+.gradle/
+
+# Generated Project Files
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.opendb
+*.VC.db
+
+# Crash & Log Files
+*.log
+sysinfo.txt
+mono_crash.*
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Blender Backup Files
+*.blend1
+*.blend1.meta
